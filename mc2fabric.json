@@ -1,5 +1,5 @@
 {
-    "lastChanged": "2026-12-11T07:25:35+0000",
+    "lastChanged": "2026-12-16T07:15:12+0000",
     "versions": [
         {
             "id": "rd-132211",
@@ -5708,9 +5708,21 @@
             "javaVersion": 25
         },
         {
-            "type": "SNAPSHOT",
             "id": "26.4.1-rc-1",
+            "type": "SNAPSHOT",
             "normalized": "26.4.1-rc.1",
+            "javaVersion": 25
+        },
+        {
+            "type": "SNAPSHOT",
+            "id": "26.4.1-rc-2",
+            "normalized": "26.4.1-rc.2",
+            "javaVersion": 25
+        },
+        {
+            "type": "SNAPSHOT",
+            "id": "26.4.1-rc-3",
+            "normalized": "26.4.1-rc.3",
             "javaVersion": 25
         }
     ]
