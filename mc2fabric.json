@@ -5732,8 +5732,8 @@
             "javaVersion": 25
         },
         {
-            "type": "RELEASE",
             "id": "26.4.1",
+            "type": "RELEASE",
             "normalized": "26.4.1",
             "javaVersion": 25
         }
